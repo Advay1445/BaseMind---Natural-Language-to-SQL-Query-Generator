@@ -1,0 +1,59 @@
+cookie:
+  expiry_days: 30
+  key: random_secret_key_please_change
+  name: basemind_login
+credentials:
+  usernames:
+    admin:
+      name: Admin
+      password: $2b$12$eR9faewLdLxLGFQT77irzusFlL7YkzUg1vzIbOpIUrf.D8mIM3c9.
+    advay:
+      email: acharekaradvay3@gmail.com
+      first_name: Advay
+      last_name: Acharekar
+      logged_in: false
+      password: $2b$12$0KdW598iVqbgQCPS04OHN.fc.6YUbQhBYwntOc9k9eux5dDfrz33S
+      password_hint: name,dob
+      roles: null
+    alex:
+      email: alex@gmail.com
+      first_name: Alex
+      last_name: Smith
+      logged_in: false
+      password: $2b$12$4xya7rBbWIxkqD3Zef9k9.bCZSWcwBLAfMcmBL3KogLvFd9z/Agw6
+      password_hint: name
+      roles: null
+    divya_1415:
+      email: rasaned10@gmail.com
+      first_name: Divya
+      last_name: Rasane
+      logged_in: false
+      password: $2b$12$tutvdbbNZMphRH/vHEjAU.Ta2xANlh3dMQtizGBFsxOXzmH0Ec9/i
+      password_hint: name,dob
+      roles: null
+    durgesh:
+      email: durgeshgsurwade@gmail.com
+      first_name: durgesh
+      last_name: surwade
+      logged_in: false
+      password: $2b$12$.zvmZwyNfo0xvZin57WUk.MFW/UDqhaFIeMch9wXZld6JR9qIjn/m
+      password_hint: name
+      roles: null
+    john_doe:
+      email: johndoe@gmail.com
+      first_name: John
+      last_name: Doe
+      logged_in: false
+      password: $2b$12$t9SRzpMiATxmNmhSLL3re.H8I59ESAsgkqDUJtq1scjTpOdm9mdOW
+      password_hint: name123
+      roles: null
+    johndoe:
+      email: johndoe1@gmail.com
+      first_name: John
+      last_name: Doe
+      logged_in: false
+      password: $2b$12$9h49PJUHst1NRTG9WGhOMu08MkKld7ionehR4N0AAnwFS5na27Tiy
+      password_hint: name
+      roles: null
+preauthorized:
+  emails: []

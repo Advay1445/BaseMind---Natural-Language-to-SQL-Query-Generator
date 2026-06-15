@@ -1,0 +1,18 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Streamlit local configurations
+.streamlit/config.toml
+.streamlit/secrets.toml
+
+# Environment variables and API keys
+.env
+secrets.env
+
+# OS specific files
+.DS_Store
+Thumbs.db
